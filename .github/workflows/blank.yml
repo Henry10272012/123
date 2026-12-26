@@ -29,6 +29,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: aimake-mod-jar
+          if-no-files-found: error
           path: |
             build/libs/*.jar
             !build/libs/*-dev.jar
